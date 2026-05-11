@@ -12,18 +12,23 @@
 
 ### Block Diagram
 
+## System/Sensor Integration
+
 ## Wireless Network Communications
 
 ## Algorithms
 
-# DIKW Pyramid Abstraction
+## DIKW Pyramid Abstraction
 
+## Project Software/Hardware management
+
+## Zephyr RTOS Advanced Libraries and Kernel Features
 
 # Equipment
 
 
 
-# System Integration
+
 
 
 
