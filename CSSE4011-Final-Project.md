@@ -1,5 +1,5 @@
 # Project Title
-Tracking Aircraft for a Sustainable Future for Brisbane
+Tracking Aircraft for a Sustainable Brisbane
 # Team Member List and Roles
 Sidney Neil, Fiachra Richards, Xander Akison
 # Project Overview/Scenario
