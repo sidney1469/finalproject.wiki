@@ -100,7 +100,7 @@ The system is made up of three zephyr nodes,a Raspberry Pi node, and a PC
 
 ### Block Diagram
 
-![](block_diagram.png)
+![](https://github.com/sidney1469/finalproject/blob/main/milestone/block_diagram.png)
 
 ## Sensor Integration
 
