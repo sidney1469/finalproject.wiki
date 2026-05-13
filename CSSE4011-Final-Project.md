@@ -38,7 +38,7 @@ We aim to make the project as transperant as possible aiming at both the hobbies
 
 Recent Surveys suggest 70% of people living in areas under a flight path report that they have been affected on a daily basis by aircraft flying overhead to some extent.
 
-Showing that having a highly reliable plane tracking and data aquisition tool would be game changing not only for Brisbanites but for the public health as a whole.
+Showing that having a highly reliable plane tracking and data aquisition api would be game changing not only for Brisbanites but for the public health as a whole.
 
 ## Team Member List and Roles
 
