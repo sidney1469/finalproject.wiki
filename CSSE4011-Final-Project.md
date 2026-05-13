@@ -228,7 +228,7 @@ The Actuator Node receives the required pitch and yaw values from the Base Node 
 - SAM-M8Q - GPS Receiver
 - Xiao BLE Sense board \* 3
 - Pan & Tilt Servo
-- Raspberry Pi
+- Raspberry Pi 3B+
 - Laptop/PC
 - Assorted male/male wires
 - Assorted USB - USB-C cables
