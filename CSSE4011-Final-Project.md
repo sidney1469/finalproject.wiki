@@ -96,9 +96,19 @@ The system is made up of three zephyr nodes,a Raspberry Pi node, and a PC
 - **Base Node**: This node will perform most of the computation and acts as a relay from the Sensor Node to the web interface on the PC. The Base Node will also send commands to the servo motors through the Actuator Node
 - **Actuator Node**: This node will have a PWM actuator driver installed and will operate the pan & tilt servos based on position commands from the Base Node
 
-### Block Diagram
+
+### Hardware Architecture - Block Diagram
 
 ![](https://github.com/sidney1469/finalproject/blob/main/milestone/block_diagram.png)
+
+### Software Architecture - Flow Charts
+#### Base Node Threads
+![](https://github.com/sidney1469/finalproject/blob/main/milestone/base_threads_a.png)
+![](https://github.com/sidney1469/finalproject/blob/main/milestone/base_threads_b.png)
+#### Actuator Node Threads
+![](https://github.com/sidney1469/finalproject/blob/main/milestone/actuator_threads.png)
+#### Sensor Node Threads
+![](https://github.com/sidney1469/finalproject/blob/main/milestone/sensor_flowchart.png)
 
 ## Sensor Integration
 
@@ -210,6 +220,8 @@ The Actuator Node receives the required pitch and yaw values from the Base Node 
 | `<zephyr/sys/json.h>` | For communicating via serial between nodes. | Base Node and Sensor Node |
 | `<zephyr/shell/shell.h>` | To help with communication between nodes and driving shell commands. | Base Node |
 | `<zephyr/drivers/uart.h>` | For driving communication between the Sensor Node and SAM-M8Q GPS. | Sensor Node |
+| `k_thread` | For handling multithreading and state machines in each node| All nodes |
+| `k_work` | For offloading high intensity tasks such as Kalman, or heap handling| Base Node |
 # Equipment
 
 - RTL2832U - Radio transponder
