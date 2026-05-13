@@ -177,7 +177,7 @@ The Actuator Node receives the required pitch and yaw values from the Base Node 
 
 ### Interface Diagram
 
-![](https://github.com/sidney1469/finalproject/blob/main/milestone/message_protocol_diagram.png)
+![](https://github.com/sidney1469/finalproject/blob/main/milestone/interface_diagram.png)
 
 ## Algorithms
 
