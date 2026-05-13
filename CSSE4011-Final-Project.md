@@ -5,9 +5,7 @@
 ### The Problem
 
 Brisbane is among the fastest growing populations in the world with a current population of approximately 2.5 million people and counting.
-
 #### 2032 Olympic Games
-
 Additionally with the upcoming 2032 Olympic games the city's population is going to grow exponentially.
 
 ### Why is this important?
@@ -20,7 +18,7 @@ More people means more housing, more planes overhead and more noise. Accompanyin
 
 Exposing people to the risks of louder neighbourhoods, resulting CO2 emissions, more noise pollution (industrial noise, roads, etc), Reduced Sleep and more.
 
-#### We Believe Brisbane _deserves better_.
+#### We Believe Brisbane deserves better.
 
 While we know we can’t in this project stop the development of houses and urbanization of industrial areas. We believe every single bit of info goes a long way which is why we have produced the solution which can help Brisbanites and hobbiests alike create informed decisions on their housing and travel like never before.
 
@@ -92,7 +90,7 @@ Code will reflect the Google C++ Style Guide and code will be sufficiently comme
 
 The system is made up of three zephyr nodes,a Raspberry Pi node, and a PC
 
-- **PC**: The PC will manage the data incoming from the base node and utilise a backend and frontend for the web interface. The Backend will be scripted in Python and HTTP requests will be handled via FastAPI to the frontend. The frontend will be implemented using the React javascript framework to keep the inteface sleek and user friendly the HTTP requests will be handled using Axios.
+- **PC**:  The PC will manage the data incoming from the base node and utilise a backend and frontend for the web interface. The Backend will be scripted in Python and HTTP requests will be handled via FastAPI to the frontend. The frontend will be implemented using the React javascript framework to keep the inteface sleek and user friendly the HTTP requests will be handled using Axios.
 - **Raspberry Pi**: A lightweight data scraper that will take information from the RTL2832U and pass it on to the Sensor Node, a Raspberry pi was selected as it is able to run Dump1090
 - **Sensor Node**: Receives the sensor data from the SAM-M8Q and the transmitted sensor data from a Raspberry Pi connected to the RTL2832U
 - **Base Node**: This node will perform most of the computation and acts as a relay from the Sensor Node to the web interface on the PC. The Base Node will also send commands to the servo motors through the Actuator Node
@@ -175,7 +173,7 @@ The Actuator Node receives the required pitch and yaw values from the Base Node 
 
 ### Message Protocol Diagram
 
-![](message_protocol_diagram.png)
+![](https://github.com/sidney1469/finalproject/blob/main/milestone/message_protocol_diagram.png)
 
 ## Algorithms
 
@@ -190,24 +188,24 @@ The Actuator Node receives the required pitch and yaw values from the Base Node 
 
 ## DIKW Pyramid Abstraction
 
-![](DIKW_diagram.png)
+![](https://github.com/sidney1469/finalproject/blob/main/milestone/DIKW_diagram.png)
 
 ## Project Software/Hardware management
 
-![](gantt_chart.png)
+![](https://github.com/sidney1469/finalproject/blob/main/milestone/gantt_chart_a.png)
+![](https://github.com/sidney1469/finalproject/blob/main/milestone/gantt_chart_b.png)
 
 ## Zephyr RTOS Advanced Libraries and Kernel Features
 
-| Library                             | Description                                                          | Nodes Utilised            |
-| ----------------------------------- | -------------------------------------------------------------------- | ------------------------- |
-| `<zephyr/sys/min_heap.h>`           | For storing closest 30 plane data.                                   | Base Node                 |
-| `<zephyr/bluetooth/services/nus.h>` | For communication between nodes.                                     | All Nodes                 |
-| `<zephyr/bluetooth/bluetooth.h>`    | To support communications between nodes.                             | All Nodes                 |
-| `<zephyr/drivers/pwm.h>`            | To drive the servo motor.                                            | Actuator Node             |
-| `<zephyr/sys/json.h>`               | For communicating via serial between nodes.                          | Base Node and Sensor Node |
-| `<zephyr/shell/shell.h>`            | To help with communication between nodes and driving shell commands. | Base Node                 |
-| `<zephyr/drivers/uart.h>`           | For driving communication between the Sensor Node and SAM-M8Q GPS.   | Sensor Node               |
-
+| Library | Description | Nodes Utilised |
+| ----------- | ----------- | ----------- |
+| `<zephyr/sys/min_heap.h>` | For storing closest 30 plane data. | Base Node |
+| `<zephyr/bluetooth/services/nus.h>` | For communication between nodes. | All Nodes |
+| `<zephyr/bluetooth/bluetooth.h>` | To support communications between nodes. | All Nodes |
+| `<zephyr/drivers/pwm.h>` | To drive the servo motor. | Actuator Node |
+| `<zephyr/sys/json.h>` | For communicating via serial between nodes. | Base Node and Sensor Node |
+| `<zephyr/shell/shell.h>` | To help with communication between nodes and driving shell commands. | Base Node |
+| `<zephyr/drivers/uart.h>` | For driving communication between the Sensor Node and SAM-M8Q GPS. | Sensor Node |
 # Equipment
 
 - RTL2832U - Radio transponder
