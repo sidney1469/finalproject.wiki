@@ -38,51 +38,6 @@ Recent Surveys suggest 70% of people living in areas under a flight path report 
 
 Showing that having a highly reliable plane tracking and data aquisition api would be game changing not only for Brisbanites but for the public health as a whole.
 
-## Team Member List and Roles
-
-### Xander
-
-#### Sensors + Data Handling (Sensor Node)
-
-Xander will focus on embedded code for the Sensor Node, as well as python code for the Raspberry Pi sensor controller. This will require establishing a BLE peripheral connection with the Base Node, and formation of data packets containing both plane and gps telemetry. The Raspberry Pi will be set up as a sensor controller for the RTL2832U, piping incoming data to the node over UART serial. Data will be decoded, filtered, sorted and packaged to .json. A zephyr driver for the gps module will be utilised, and gps data will be sent to the Base Node when required. The Node will have to handle package BLE timing, alongside sensor polling for both sensors.
-
-### Fiachra
-
-#### Core Intelligence + Control (Base Node)
-
-Fiachra will focus on writing embedded code for the Base Node, as well as an initial zephyr driver for the gps module. Firstly, a zephyr driver will be created for the SAM-M8Q GPS module. Then for the Base Node, two BLE NUS central connections will be established to work with peripheral connections at the Actuator Node, and Sensor Node respectively. The Base Node must also parse incoming .json data, and format it as a min-heap. The Base Node will have to run a Kalman Filter on the incoming data, and compute nearest calculations such as relative position. It should also be able to continuously track positional data for a chosen plane (dashboard). Fiachra will also develop a UART serial communication with the dashboard, with ability to send data to, and receive data/requests from the dashboard. Finally, the chosen plane (dashboard) position should be communicated to the Actuator Node. The Base Node must also maintain a multi-threaded state machine and manage memory throughout.
-
-### Sidney
-
-#### Dashboard + Actuation + Integration
-
-Sidney will handle dashboard design, and integration as well as embedded code for the Actuator Node. This will involve creating a Zephyr driver for the 2-axis servo at the Actuator Node, utilising PWM. Sidney will introduce a BLE NUS peripheral connection to receive positional commands from the Base Node. He will also have to develop the web dashboard UI to display current planes and plane data and allow for user selection of visible planes. It should also be able to visualise the continuous flight path of the chosen plane, and send the selected plane ID to the Base Node.
-
-## Deliverables & Key Performance Indicators
-
-### 1. Dashboard Data Vision
-
-The web dashboard should be able to plot aircraft and user (Base Node) position, with no loss of data as received from the base. It should be able to plot at least 30 planes at once, and store 60 seconds of plane data for each plane.
-
-### 2. Dashboard to Actuator Communication
-
-User should be able to select and toggle to a plane on the dashboard and have the servo reflect the planes position within a 3 second window.
-
-### 3. Actuator Accuracy
-
-The servo be able to update position to point at the chosen plane no less then once per second, to within 15 degrees of precision.
-
-### 4. Min-Heap
-
-The Base Node should store data for 30 planes as received from the Sensor Node in a min-heap.
-
-### 5. System runtime & Memory Management
-
-Memory will be dynamically managed across the 3 nodes, such that the system can run for at least 10 minutes with no issues.
-
-### 6: Maintain Good Code Style and Coding Practices
-
-Code will reflect the Google C++ Style Guide and code will be sufficiently commented.
 
 ## System Overview
 
