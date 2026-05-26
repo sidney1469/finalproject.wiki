@@ -9,7 +9,7 @@
 * [6. Wireless Network Communications](06-Wireless-Network-Communications)
 * [7. Algorithms](07-Algorithms)
 * [8. DIKW Pyramid Abstraction](08-DIKW-Pyramid-Abstraction)
-* [9. Task Allocation & Timeline](09- Task-Allocation-&-Timeline)
+* [9. Task Allocation & Timeline](09-Task-Allocation-&-Timeline)
 * [10. Zephyr RTOS Advanced Libraries & Kernel Features](10-Zephyr-RTOS-Advanced-Libraries-&-Kernel-Features)
 * [11. Equipment](11-Equipment)
 
