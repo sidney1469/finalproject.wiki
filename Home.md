@@ -1,4 +1,4 @@
-# Wheat Weywot
+# Wheat Weywot | Tracking Aircraft for a Sustainable future for Brisbane
 
 # Table of Contents
 * [1. Project Overview](Project-Overview)
