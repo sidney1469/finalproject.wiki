@@ -72,19 +72,24 @@
 ## Sidney
 # 25/05
 ## Xander
+ actuator node to use two 180 degree servos side-by-side
 
 ## Fiachra
+- Reworked ads_b.py to correctly reconnect after serial or dump1090 error.
 
 ## Sidney
 # 26/05
 ## Xander
+- Fixed pi->sensor->base bottlenecking - BLE and Serial
+- Reworked actuator node to use two 180 degree servos side-by-side
+- Tweaked plane sim to more closely simulate dump1090
 
 ## Fiachra
+- Fixed pi->sensor->base bottlenecking - BLE and Serial
+- Added final shell commands
+- Finished and reworked tracking code for chosen plane on Base Node
+- Debugged minheap and added purge functionality
 
 ## Sidney
-# 27/05
-## Xander
-
-## Fiachra
-
-## Sidney
+- Finished and debugged frontend and backend
+- Finished file system implementation
