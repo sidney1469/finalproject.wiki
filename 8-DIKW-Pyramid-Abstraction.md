@@ -1,0 +1,1 @@
+![](https://github.com/sidney1469/finalproject/blob/main/milestone/DIKW_diagram.png)
