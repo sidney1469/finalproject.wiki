@@ -1,43 +1,40 @@
 # 13/05
+
 ## Xander
+- Researched GPS driver
 
 ## Fiachra
+- Started Raspberry Pi & dump1090 testing
 
 ## Sidney
-# 14/05
-## Xander
+- Started dashboard frontend
 
-## Fiachra
-
-## Sidney
-# 15/05
-## Xander
-
-## Fiachra
-
-## Sidney
 # 16/05
-## Xander
 
 ## Fiachra
+- Created ads_b.py - first attempt
 
-## Sidney
-# 17/05
-## Xander
-
-## Fiachra
-
-## Sidney
 # 18/05
+
 ## Xander
+- Created GPS driver - first attempt
+- Wrote BLE peripheral - later deprecated
 
 ## Fiachra
+- Added receive thread to base
+- Created initial BLE client thread in base - later deprecated
+- Established working ads_b.py and service alongside dump1090
 
 ## Sidney
+- Added frontend
+- Established backend->frontend communication
+
 # 19/05
 ## Xander
+- Added serial functionality to read from pi
 
 ## Fiachra
+- Revised BLE central code and started on dual functionality - later deprecated
 
 ## Sidney
 # 20/05
