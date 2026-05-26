@@ -12,4 +12,5 @@
 * [9. Project Software/Hardware Management](09-Project-Software/Hardware-Management)
 * [10. Zephyr RTOS Advanced Libraries & Kernel Features](10-Zephyr-RTOS-Advanced-Libraries-&-Kernel-Features)
 * [11. Equipment](11-Equipment)
+* [12. Progress](12-Progress)
 
