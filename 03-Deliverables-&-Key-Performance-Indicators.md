@@ -17,7 +17,3 @@ The Base Node should store data for 30 planes as received from the Sensor Node i
 # 5. System runtime & Memory Management
 
 The system can run for at least 10 minutes with no issues.
-
-# 6: Maintain Good Code Style and Coding Practices
-
-Code will reflect the Google C++ Style Guide and code will be sufficiently commented.
