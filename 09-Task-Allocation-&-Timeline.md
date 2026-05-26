@@ -46,10 +46,9 @@
 
 #### Xander
 - Finished first sensor node revision.
+
 #### Fiachra
 - Established first working dual BLE NUS central - later deprecated.
-
-#### Sidney
 
 ## 21/05 (Thursday)
 
@@ -57,7 +56,6 @@
 
 #### Fiachra
 - Added watchdog timers for each node to handle thread starvation and similar issues.
-#### Sidney
 
 ## 22/05 (Friday)
 
@@ -68,26 +66,18 @@
 - Refactored central BLE code for base node to be used as modular library - moved to lib folder.
 - Wrote a BLE handler to hold specific instances for base node.
 
-#### Sidney
-
 ## 23/05 (Saturday)
-
-#### Xander
 
 #### Fiachra
 - Completely rewrote shell library for base node, to catch up with progression in other base node areas.
 - Wrote Kalman Filter and matrix lib for base node.
 - Rewrote BlE peripheral for both nodes. Unified, such that the same code can be ran from either node, with options to send and receive. Moved to lib folder.
-#### Sidney
 
 ## 24/05 (Sunday)
-
-#### Xander
 
 #### Fiachra
 - Designed Kalman Filter handler, to keep track of multiple instance for each plane in the heap.
 - Designed (lat,lon)->cartesian conversion library to work with library.
-#### Sidney
 
 ## 25/05 (Monday)
 
