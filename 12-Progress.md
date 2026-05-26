@@ -1,92 +1,99 @@
-# 13/05
+## 13/05
 
-## Xander
+#### Xander
 - Researched GPS driver
 
-## Fiachra
+#### Fiachra
 - Started Raspberry Pi & dump1090 testing
 
-## Sidney
+#### Sidney
 - Started dashboard frontend
 
-# 16/05
+## 16/05
 
-## Fiachra
+#### Fiachra
 - Created ads_b.py - first attempt
 
-# 18/05
+## 18/05
 
-## Xander
+#### Xander
 - Created GPS driver - first attempt
 - Wrote BLE peripheral - later deprecated
 
-## Fiachra
+#### Fiachra
 - Added receive thread to base
 - Created initial BLE client thread in base - later deprecated
 - Established working ads_b.py and service alongside dump1090
 
-## Sidney
+#### Sidney
 - Added frontend
 - Established backend->frontend communication
 
-# 19/05
-## Xander
+## 19/05
+
+#### Xander
 - Added serial functionality to read from pi
 
-## Fiachra
+#### Fiachra
 - Revised BLE central code and started on dual functionality - later deprecated
 
-## Sidney
-# 20/05
-## Xander
+#### Sidney
 
-## Fiachra
+## 20/05
 
-## Sidney
-# 21/05
-## Xander
+#### Xander
 
-## Fiachra
+#### Fiachra
 
-## Sidney
-# 22/05
-## Xander
+#### Sidney
+## 21/05
 
-## Fiachra
+#### Xander
 
-## Sidney
-# 23/05
-## Xander
+#### Fiachra
 
-## Fiachra
+#### Sidney
+## 22/05
 
-## Sidney
-# 24/05
-## Xander
+#### Xander
 
-## Fiachra
+#### Fiachra
 
-## Sidney
-# 25/05
-## Xander
+#### Sidney
+## 23/05
+
+#### Xander
+
+#### Fiachra
+
+#### Sidney
+## 24/05
+
+#### Xander
+
+#### Fiachra
+
+#### Sidney
+## 25/05
+#### Xander
  actuator node to use two 180 degree servos side-by-side
 
-## Fiachra
+#### Fiachra
 - Reworked ads_b.py to correctly reconnect after serial or dump1090 error.
 
-## Sidney
-# 26/05
-## Xander
+#### Sidney
+## 26/05
+#### Xander
 - Fixed pi->sensor->base bottlenecking - BLE and Serial
 - Reworked actuator node to use two 180 degree servos side-by-side
 - Tweaked plane sim to more closely simulate dump1090
 
-## Fiachra
+#### Fiachra
 - Fixed pi->sensor->base bottlenecking - BLE and Serial
 - Added final shell commands
 - Finished and reworked tracking code for chosen plane on Base Node
 - Debugged minheap and added purge functionality
 
-## Sidney
+#### Sidney
 - Finished and debugged frontend and backend
 - Finished file system implementation
