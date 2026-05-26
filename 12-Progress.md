@@ -1,4 +1,4 @@
-## 13/05
+## 13/05 (Wednesday)
 
 #### Xander
 - Researched GPS driver
@@ -9,12 +9,12 @@
 #### Sidney
 - Started dashboard frontend
 
-## 16/05
+## 16/05 (Saturday)
 
 #### Fiachra
 - Created ads_b.py - first attempt
 
-## 18/05
+## 18/05 (Monday)
 
 #### Xander
 - Created GPS driver - first attempt
@@ -29,7 +29,7 @@
 - Added frontend
 - Established backend->frontend communication
 
-## 19/05
+## 19/05 (Tuesday)
 
 #### Xander
 - Added serial functionality to read from pi
@@ -39,50 +39,58 @@
 
 #### Sidney
 
-## 20/05
+## 20/05 (Wednesday)
 
 #### Xander
 
 #### Fiachra
 
 #### Sidney
-## 21/05
+
+## 21/05 (Thursday)
 
 #### Xander
 
 #### Fiachra
 
 #### Sidney
-## 22/05
+
+## 22/05 (Friday)
 
 #### Xander
 
 #### Fiachra
 
 #### Sidney
-## 23/05
+
+## 23/05 (Saturday)
 
 #### Xander
 
 #### Fiachra
 
 #### Sidney
-## 24/05
+
+## 24/05 (Sunday)
 
 #### Xander
 
 #### Fiachra
 
 #### Sidney
-## 25/05
+
+## 25/05 (Monday)
+
 #### Xander
- actuator node to use two 180 degree servos side-by-side
+- actuator node to use two 180 degree servos side-by-side
 
 #### Fiachra
 - Reworked ads_b.py to correctly reconnect after serial or dump1090 error.
 
 #### Sidney
-## 26/05
+
+## 26/05 (Tuesday)
+
 #### Xander
 - Fixed pi->sensor->base bottlenecking - BLE and Serial
 - Reworked actuator node to use two 180 degree servos side-by-side
