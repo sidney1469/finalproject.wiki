@@ -16,7 +16,7 @@ The Base Node should store data for 30 planes as received from the Sensor Node i
 
 # 5. System runtime & Memory Management
 
-Memory will be dynamically managed across the 3 nodes, such that the system can run for at least 10 minutes with no issues.
+The system can run for at least 10 minutes with no issues.
 
 # 6: Maintain Good Code Style and Coding Practices
 
