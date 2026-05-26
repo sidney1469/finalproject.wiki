@@ -37,13 +37,12 @@
 #### Fiachra
 - Revised BLE central code and started on dual functionality - later deprecated
 
-#### Sidney
-
 ## 20/05 (Wednesday)
 
 #### Xander
-
+- Finished first sensor node revision
 #### Fiachra
+- Established first working dual BLE NUS central - later deprecated
 
 #### Sidney
 
