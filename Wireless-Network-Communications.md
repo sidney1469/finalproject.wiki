@@ -1,6 +1,4 @@
-## Wireless Network Communications
-
-### Raspberry Pi
+# Raspberry Pi
 
 The Raspberry Pi is responsible for receiving the information from the RTL2832U transponder using Dump1090, once processed, the relevant plane information will be sent via serial in a json format to the zephyr based Sensor Node. The json format will be the following.
 
@@ -17,7 +15,7 @@ The Raspberry Pi is responsible for receiving the information from the RTL2832U 
         ...
     ]}
 
-### Sensor Node
+# Sensor Node
 
 The Sensor Node is responsible for the following:
 
@@ -43,7 +41,7 @@ The packaged packet will be transmitted via BLE to the Base Node, this will use 
     {"lat": float, "long",
     float, "alt": float }]}
 
-### Base Node
+# Base Node
 
 The Base Node is responsible for the following:
 
@@ -55,7 +53,7 @@ The communication to the Actuator Node will be via BLE NUS communication where i
 
     {"pitch": float, "yaw": float}
 
-### Actuator Node
+# Actuator Node
 
 The Actuator Node receives the required pitch and yaw values from the Base Node and moves the servos using PWM signals connected to GPIO pins.
 
