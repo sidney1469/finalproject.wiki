@@ -1,6 +1,6 @@
 # 1. Dashboard Data Vision
 
-The web dashboard should be able to plot aircraft and user (Base Node) position, with no loss of data as received from the base. It should be able to plot at least 30 planes at once, and store 60 seconds of plane data for each plane.
+The web dashboard should be able to plot aircraft and user (Base Node) position, with no loss of data as received from the base. It should be able to plot at least 10 planes at once, and store 60 seconds of plane data for each plane.
 
 # 2. Dashboard to Actuator Communication
 
@@ -8,7 +8,7 @@ User should be able to select and toggle to a plane on the dashboard and have th
 
 # 3. Actuator Accuracy
 
-The servo be able to update position to point at the chosen plane no less then once per second, to within 15 degrees of precision.
+The servo be able to update position to within 15 degrees of precision.
 
 # 4. Min-Heap
 
