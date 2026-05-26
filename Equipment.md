@@ -1,0 +1,8 @@
+- RTL2832U - Radio transponder
+- SAM-M8Q - GPS Receiver
+- Xiao BLE Sense board \* 3
+- Pan & Tilt Servo
+- Raspberry Pi 3B+
+- Laptop/PC
+- Assorted male/male wires
+- Assorted USB - USB-C cables
